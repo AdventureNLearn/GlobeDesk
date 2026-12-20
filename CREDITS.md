@@ -2,7 +2,9 @@
 
 GlobeDesk is by **AdventureNLearn** ([@AdventureNLearn](https://x.com/AdventureNLearn)).
 
-- **Code:** MIT ([LICENSE](LICENSE)).
+- **Code:** [MITNC-1.0](LICENSE-MITNC) for eligible original code; retained MIT grants ([LICENSE](LICENSE)).
+
+MITNC-1.0 applies only to eligible original code to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights, contributor-owned code and its existing MIT terms, CC BY 4.0 content, geographic datasets, third-party assets and dependencies retain their existing licenses, notices and restrictions. User-created media is excluded.
 - **AdventureNLearn content:** CC BY 4.0 ([LICENSE-CONTENT](LICENSE-CONTENT)). That covers the episode text, screenshots and docs. Credit "AdventureNLearn".
 
 - **Inter:** SIL Open Font License 1.1, local Inter variable cut. See `fonts/Inter-OFL.txt`.
