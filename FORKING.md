@@ -19,6 +19,10 @@ Forks are welcome. GlobeDesk is a Civic Intelligence Project, and the licences e
 
 ## Licence obligations
 
+MITNC-1.0 applies only to eligible original code to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights, contributor-owned code and its existing MIT terms, CC BY 4.0 content, geographic datasets, third-party assets and dependencies retain their existing licenses, notices and restrictions. User-created media is excluded.
+
+For eligible original code see [LICENSE-MITNC](LICENSE-MITNC). MIT grants below remain valid.
+
 - **Code (MIT, [LICENSE](LICENSE)).** Keep the copyright and permission notice in your copy of `LICENSE`. You can add your own copyright line for your changes.
 - **Content (CC BY 4.0, [LICENSE-CONTENT](LICENSE-CONTENT)).** If you reuse AdventureNLearn's episode text, screenshots or docs, keep a credit line such as:
 
