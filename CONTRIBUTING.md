@@ -1,6 +1,6 @@
 # Contributing to GlobeDesk
 
-GlobeDesk is a **Civic Intelligence Project**: a free, open-source, local-first globe for map-led stories built on public records. Code is MIT ([LICENSE](LICENSE)); AdventureNLearn's content is CC BY 4.0 ([LICENSE-CONTENT](LICENSE-CONTENT)). Contributions are welcome, and this page explains how to shape one so the maintainer can review it quickly.
+GlobeDesk is a **Civic Intelligence Project**: a free, source-available, local-first globe for map-led stories built on public records. Eligible original code is MITNC-1.0 ([LICENSE-MITNC](LICENSE-MITNC)); AdventureNLearn's content is CC BY 4.0 ([LICENSE-CONTENT](LICENSE-CONTENT)). Contributions are welcome, and this page explains how to shape one so the maintainer can review it quickly.
 
 By taking part you agree to the [Code of Conduct](CODE_OF_CONDUCT.md). Want to take the project in your own direction instead? See [FORKING.md](FORKING.md).
 
@@ -117,5 +117,9 @@ Your **personal layer** (your pins, notes, followed topics and links) is differe
 Security problems go through [SECURITY.md](SECURITY.md), not a public issue.
 
 ## Licensing of contributions
+
+MITNC-1.0 applies only to eligible original code to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights, contributor-owned code and its existing MIT terms, CC BY 4.0 content, geographic datasets, third-party assets and dependencies retain their existing licenses, notices and restrictions. User-created media is excluded.
+
+The existing inbound contribution terms below are unchanged.
 
 By contributing, you agree that your code is released under the MIT License ([LICENSE](LICENSE)) and your content (text, images, docs) under CC BY 4.0 ([LICENSE-CONTENT](LICENSE-CONTENT)). Third-party data you add keeps its own licence, which you must name.
