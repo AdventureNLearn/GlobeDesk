@@ -3,9 +3,9 @@ GlobeDesk content license
 
 Copyright (c) 2026 AdventureNLearn
 
-GlobeDesk uses two licenses:
+GlobeDesk uses scoped code and content licenses:
 
-- Code is under the MIT License (see LICENSE).
+- Eligible original code is under MITNC-1.0 (see LICENSE-MITNC); existing MIT grants remain valid (see LICENSE).
 - AdventureNLearn's own content is under the Creative Commons Attribution 4.0
   International License (CC BY 4.0). The full legal code is below and at
   https://creativecommons.org/licenses/by/4.0/legalcode
@@ -40,7 +40,7 @@ Covered by CC BY 4.0 (to the extent AdventureNLearn holds rights in it)
 
 NOT covered by CC BY 4.0
 ------------------------
-- Code (MIT, see LICENSE), vendored libraries (their own licenses, see
+- Code (MITNC-1.0 or retained MIT, see LICENSE-MITNC and LICENSE), vendored libraries (their own licenses, see
   vendor/), fonts (SIL OFL 1.1, see demo/assets/fonts/FONTS.txt), map data and
   tiles, and anything credited to someone else in CREDITS.md.
 - US voice clips (the .wav files directly in
