@@ -6,13 +6,15 @@ Pick your stories and the globe flies from orbit down to street level for each o
 
 > **v1.5.1 · Atlas** · by [@AdventureNLearn](https://x.com/AdventureNLearn) · Live: [globedesk.grok.me](https://globedesk.grok.me).
 
-## Civic Intelligence Project, open source
+## Civic Intelligence Project, source-available
 
-GlobeDesk is a free, open-source public resource for civic, public-record storytelling. Code is MIT and AdventureNLearn's content is CC BY 4.0.
+GlobeDesk is a free, source-available public resource for civic, public-record storytelling. Eligible original code is MITNC-1.0 and AdventureNLearn's content remains CC BY 4.0.
+
+MITNC-1.0 applies only to eligible original code to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights, contributor-owned code and its existing MIT terms, CC BY 4.0 content, geographic datasets, third-party assets and dependencies retain their existing licenses, notices and restrictions. User-created media is excluded.
 
 - **Contribute:** data layers, sources, fixes, translations and docs. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
 - **Fork:** branch off for your own newsroom, classroom or city. See [FORKING.md](FORKING.md).
-- **License:** [LICENSE](LICENSE) (MIT) and [LICENSE-CONTENT](LICENSE-CONTENT) (CC BY 4.0); third-party terms in [CREDITS.md](CREDITS.md).
+- **License:** [LICENSE-MITNC](LICENSE-MITNC) (MITNC-1.0); [LICENSE](LICENSE) (retained MIT grants) and [LICENSE-CONTENT](LICENSE-CONTENT) (CC BY 4.0); third-party terms in [CREDITS.md](CREDITS.md).
 - **Security:** report privately, see [SECURITY.md](SECURITY.md).
 
 ## Risks (read first)
@@ -33,7 +35,7 @@ Found a security issue? See [SECURITY.md](SECURITY.md).
 
 ## Contents
 
-- [Civic Intelligence Project, open source](#civic-intelligence-project-open-source)
+- [Civic Intelligence Project, source-available](#civic-intelligence-project-source-available)
 - [Risks (read first)](#risks-read-first)
 - [What you get](#what-you-get)
 - [Quick start](#quick-start)
@@ -197,7 +199,7 @@ python3 tools/make_starter_zip.py            # builds the starter zip and scans 
 
 ## License and credits
 
-- **Code:** MIT. See [LICENSE](LICENSE).
+- **Code:** [MITNC-1.0](LICENSE-MITNC) for eligible original code; [MIT](LICENSE) for retained grants.
 - **Content:** AdventureNLearn's content is [CC BY 4.0](LICENSE-CONTENT). That covers the episode text, screenshots and docs. Credit "AdventureNLearn".
 - **Not covered by either:** third-party parts keep their own terms. This includes MapLibre (BSD-3), map data and tiles, fonts (OFL), and the creators and sources linked on cards.
 - **US voice clips are non-commercial.** The demo's "US" voice (Piper `en_US-hfc_male-medium`) uses a CC BY-NC-SA 4.0 dataset (non-commercial, share-alike) and was fine-tuned from lessac (Blizzard 2013 license). Those clips are for non-commercial use only and are excluded from the CC BY 4.0 grant. The "British" voice (Piper `en_GB-vctk-medium`, CC BY 4.0 data) has no such limit. See [CREDITS.md](CREDITS.md).
